@@ -15,6 +15,16 @@ El módulo de **students** es el que contiene toda la información de nuestros u
 * Un hacker puede tener más de un trabajo, sólo recuerda que un trabajo pertenece a un área laboral, de manera que el trabajo podría ser CTO en **startup_chingona** y el área de trabajo podría también ser **tecnología** o **emprendimiento**. Siéntete libre de registrar nuevos trabajos y áreas laborales.
 * Un hacker puede estar en más de un programa, esto sucede debido a que tenemos hackers que van a volver a tomar otro batch pero en otro programa. Ten cuidado cuando cambies a un hacker de cinta.
 
+#Attendances
+
+El módulo **attendances** es el encargado de llevar el seguimiento de los hackers tras cada sesión dada. En pocas palabras, de pasar lista.
+
+La mayor parte de la interacción la harás en la URL [http://devf-users.devf.mx/attendance/](http://devf-users.devf.mx/attendance/) pero si necesitas cambiar algo en el tiempo, puedes hacerlo en la consola de administración.
+
+### [http://devf-users.devf.mx/attendance/](http://devf-users.devf.mx/attendance/) 
+Esta URL sólo funciona por día, así que en el transcurso del día deberás marcar quienes de tus hackers si llegaron a la sesión y quienes no. **NO VAYAS A OLVIDAR HACERLO**. En la URL tenemos tres estados: **It's here**, **It's not here** y **We don't know!**. Al final del día no debe quedar ni un hacker en el estado **We don't know!** ya que eso arruinaría los conteos finales y las estadísticas.
+
+#Preguntas frecuentes
 
 ##### ¿Cómo entrar a la plataforma de administrador?
 Visita http://devf-users.devf.mx/admin/ para iniciar sesión
