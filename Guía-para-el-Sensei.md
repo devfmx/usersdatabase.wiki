@@ -31,3 +31,6 @@ Visita http://devf-users.devf.mx/admin/ para iniciar sesión
 
 ##### ¿Qué debo hacer una vez que inicié sesión?
 * Cambia la contraseña en [este link.](http://devf.dev:8000/admin/password_change/)
+
+##### ¿Cómo cambio mi username?
+* Contacta a un superusuario
