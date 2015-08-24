@@ -1,4 +1,6 @@
-La sitio de administración que maneja Django se basa en **_aplicaciones_** las cuales son como _módulos de la plataforma_, tu cuenta tiene acceso a dos módulos, el módulo de **students** y el módulo de **attendances**.
+El sitio de administración que maneja Django se basa en **_aplicaciones_** las cuales son como _módulos de la plataforma_, tu cuenta tiene acceso a dos módulos, el módulo de **students** y el módulo de **attendances**.
+
+# Students
 
 El módulo de **students** es el que contiene toda la información de nuestros usuarios, eres libre y tienes los permisos para poder cambiar dicha información así que editemos las cosas con cuidado.
 
